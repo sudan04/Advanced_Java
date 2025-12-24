@@ -1,0 +1,5 @@
+// step 1: Define the interface  in idl
+
+interface Calculator{
+    long multiply(long a, long b);
+}
